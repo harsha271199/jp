@@ -1,21 +1,22 @@
-# 🏗️ Construction Entry-Level Jobs — December 02, 2026
+# 🏗️ Construction Entry-Level Jobs — December 03, 2026
 > Updated every hour. Newest detected batch first. US construction/civil roles; explicit required minimum experience above 2 years is rejected.
 
-### 🕐 Batch at 2026-12-02 12:12:34
+### 🕐 Batch at 2026-12-03 15:34:17
 
-📊 **5 new construction jobs this batch:**
-- Clayco, Chicago, Ill.: 1 job
-- Gilbane Building Co., Providence, R.I.†: 1 job
+📊 **6 new construction jobs this batch:**
+- HITT Contracting, Falls Church, Va.: 1 job
+- Skanska USA, New York, N.Y.†: 1 job
 - Sundt Construction Inc., Tempe, Ariz.: 2 jobs
-- The Weitz Co., Des Moines, Iowa†: 1 job
+- Swinerton Inc., Concord, Calif.: 2 jobs
 
 | 🏢 Company | 📍 Location | 💼 Role | 🔗 Link | 📅 Posted |
 |---|---|---|---|---|
-| **Clayco, Chicago, Ill.** | Cheyenne, WY, United States | Project Cost Engineer | [Apply](https://jobs.crelate.com/portal/clayco/job/u3drojk5jhqdccidfwt9pnnsfo) | 2026-12-01T17:10:24Z |
-| **Gilbane Building Co., Providence, R.I.†** | N/A | Construction Engineer I | [Apply](https://careers-gilbaneco.icims.com/jobs/14826/construction-engineer-i/job?in_iframe=1) | 2024-12-02T12:11:38.294Z |
-| **Sundt Construction Inc., Tempe, Ariz.** | Burlington, TX, United States | Field Coordinator | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12006/?utm_medium=jobshare) | 2026-12-01 |
-| **Sundt Construction Inc., Tempe, Ariz.** | Phoenix, AZ, United States | Project Engineer - Advanced Facilities | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11739/?utm_medium=jobshare) | 2026-10-30 |
-| **The Weitz Co., Des Moines, Iowa†** | Des Moines, IA, US | Project Engineer - Industrial Construction (Traveling) | [Apply](https://careers.weitz.com/job/des-moines/project-engineer-industrial-construction-traveling/48937/104072124080) | 2026-12-02 |
+| **HITT Contracting, Falls Church, Va.** | Falls Church, VA | Commercial Construction Assistant Project Manager - Government | [Apply](https://hitt.wd503.myworkdayjobs.com/en-US/HITT/job/Falls-Church-VA/Commercial-Construction-Assistant-Project-Manager---Government_JR103077) | Posted Yesterday |
+| **Skanska USA, New York, N.Y.†** | Greensboro, NC | Project Engineer | [Apply](https://careers-skanska.icims.com/jobs/10748/login) | 2026-12-02T18:41:00+0000 |
+| **Sundt Construction Inc., Tempe, Ariz.** | Tucson, AZ, United States | Project Controls Engineer II | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12024/?utm_medium=jobshare) | 2026-12-02 |
+| **Sundt Construction Inc., Tempe, Ariz.** | Nashville, TN, United States | Project Engineer - Transportation | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12015/?utm_medium=jobshare) | 2026-12-02 |
+| **Swinerton Inc., Concord, Calif.** | Los Angeles CA | Assistant Superintendent | [Apply](https://swinerton.wd1.myworkdayjobs.com/en-US/Swinerton_External_Career/job/Los-Angeles-CA/Assistant-Superintendent_J18370) | Posted Yesterday |
+| **Swinerton Inc., Concord, Calif.** | Dallas TX | Assistant Superintendent | [Apply](https://swinerton.wd1.myworkdayjobs.com/en-US/Swinerton_External_Career/job/Dallas-TX/Assistant-Superintendent_J18368) | Posted Yesterday |
 
 ---
 
