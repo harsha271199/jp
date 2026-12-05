@@ -1,34 +1,22 @@
-# 🏗️ Construction Entry-Level Jobs — December 04, 2026
+# 🏗️ Construction Entry-Level Jobs — December 05, 2026
 > Updated every hour. Newest detected batch first. US construction/civil roles; explicit required minimum experience above 2 years is rejected.
 
-### 🕐 Batch at 2026-12-04 17:41:04
+### 🕐 Batch at 2026-12-05 00:32:03
 
 📊 **5 new construction jobs this batch:**
-- Clark Group, McLean, Va.: 2 jobs
-- PCL Construction Enterprises Inc., Denver, Colo.†: 2 jobs
-- SOLV Energy, San Diego, Calif.: 1 job
-
-| 🏢 Company | 📍 Location | 💼 Role | 🔗 Link | 📅 Posted |
-|---|---|---|---|---|
-| **Clark Group, McLean, Va.** | Richmond, VA | Assistant Superintendent | [Apply](https://clark.wd503.myworkdayjobs.com/en-US/ClarkExternal/job/Richmond-VA/Assistant-Superintendent_R5023100) | Posted Yesterday |
-| **Clark Group, McLean, Va.** | El Paso, TX | Project Engineer | [Apply](https://clark.wd503.myworkdayjobs.com/en-US/ClarkExternal/job/El-Paso-TX/Project-Engineer_R5025855) | Posted 2 Days Ago |
-| **PCL Construction Enterprises Inc., Denver, Colo.†** | Texas, Ar | Field Engineer | [Apply](https://careers.pcl.com/job/Field-Engineer-TX/1455918100/) | Unknown |
-| **PCL Construction Enterprises Inc., Denver, Colo.†** | Texas, Ar | Project Engineer | [Apply](https://careers.pcl.com/job/Project-Engineer-TX/1455918400/) | Unknown |
-| **SOLV Energy, San Diego, Calif.** | Galesburg, IL | Entry Project Engineer (Temp-to-Hire) (Galesburg, IL) | [Apply](https://solvenergy.wd1.myworkdayjobs.com/en-US/SOLV_External_Career/job/Galesburg-IL/Entry-Project-Engineer--Temp-to-Hire---Galesburg--IL-_J14439) | Posted 2 Days Ago |
-
----
-
-### 🕐 Batch at 2026-12-04 08:52:14
-
-📊 **3 new construction jobs this batch:**
-- Clune Construction, Chicago, Ill.: 2 jobs
+- McGough, Roseville, Minn.: 1 job
+- Sundt Construction Inc., Tempe, Ariz.: 1 job
 - The Christman Co., Lansing, Mich.: 1 job
+- The Weitz Co., Des Moines, Iowa†: 1 job
+- Walbridge, Detroit, Mich.: 1 job
 
 | 🏢 Company | 📍 Location | 💼 Role | 🔗 Link | 📅 Posted |
 |---|---|---|---|---|
-| **Clune Construction, Chicago, Ill.** | Atlanta, GA | Assistant MEP Coordinator | [Apply](https://clunegc.wd12.myworkdayjobs.com/en-US/CluneGC/job/Atlanta-GA/Assistant-MEP-Coordinator_JR101124) | Posted 3 Days Ago |
-| **Clune Construction, Chicago, Ill.** | Vienna, VA | Assistant Project Manager | [Apply](https://clunegc.wd12.myworkdayjobs.com/en-US/CluneGC/job/Vienna-VA/Assistant-Project-Manager_JR101564) | Posted 14 Days Ago |
-| **The Christman Co., Lansing, Mich.** | Grand Rapids, MI | Estimator | [Apply](https://christmanco.wd108.myworkdayjobs.com/en-US/careers/job/Grand-Rapids-MI/Estimator_R-100801) | Posted 3 Days Ago |
+| **McGough, Roseville, Minn.** | MT Helena | Regional Project Engineer | [Apply](https://mcgough.wd504.myworkdayjobs.com/en-US/McGoughGlobalCareers/job/MT-Helena/Regional-Project-Engineer_JR136) | Posted Today |
+| **Sundt Construction Inc., Tempe, Ariz.** | Glendale, AZ, United States | Assistant Project Manager | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12053/?utm_medium=jobshare) | 2026-12-05 |
+| **The Christman Co., Lansing, Mich.** | Indianapolis, IN | Project Engineer | [Apply](https://christmanco.wd108.myworkdayjobs.com/en-US/careers/job/Indianapolis-IN/Project-Engineer_R-100804) | Posted Today |
+| **The Weitz Co., Des Moines, Iowa†** | Denver, CO, US | Project Engineer I | [Apply](https://careers.weitz.com/job/denver/project-engineer-i/48937/104181268736) | 2026-12-04 |
+| **Walbridge, Detroit, Mich.** | You can be located anywhere in the US, if | Site Safety Engineer | [Apply](https://careers-walbridge.icims.com/jobs/2700/site-safety-engineer/job?in_iframe=1) | 2026-12-04T05:00:00.000Z |
 
 ---
 
